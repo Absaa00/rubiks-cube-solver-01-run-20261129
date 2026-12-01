@@ -1,5 +1,9 @@
 # Rubik's Cube Solver — rubiks-cube-solver-01-run-20261129
 
+[![make.fun](https://make.fun/badge/rubiks-cube-solver-01-run-20261129.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129)
+
+Built for the [Rubik's Cube solver competition on make.fun](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129).
+
 A Kociemba two-phase solver in a single `main.ts` (Node 22, stdlib only, no
 network, no clock): it reads `/input/<id>/cube.txt` (54-letter Kociemba
 facelet string) and writes `/output/<id>/solution.txt` (moves in the
